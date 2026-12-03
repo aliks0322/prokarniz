@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Прокарниз · карнизы и шторы для партнёров</title>
+<meta name="description" content="Карнизы, автоматические карнизы, рулонные шторы и жалюзи для салонов штор, монтажников и дизайнеров: партнёрские условия, срок изготовления в договоре, образцы для показа клиентам.">
+<link rel="canonical" href="https://{{домен}}/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Прокарниз · карнизы и шторы для партнёров">
+<meta property="og:description" content="Партнёрские условия, срок изготовления в договоре, образцы для показа клиентам.">
+<meta property="og:image" content="https://{{домен}}/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" href="assets/fonts/piazzolla-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%275%27 y=%275%27 width=%2722%27 height=%2722%27 rx=%274%27 fill=%27%23d99a3e%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<style>
+  /* ---- шрифты: свои файлы, без Google Fonts ---------------------------- */
+  @font-face { font-family: "Piazzolla"; font-style: normal; font-weight: 500 600; font-display: swap;
+    src: url(assets/fonts/piazzolla-cyr.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Piazzolla"; font-style: normal; font-weight: 500 600; font-display: swap;
+    src: url(assets/fonts/piazzolla-lat.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+  @font-face { font-family: "Piazzolla"; font-style: italic; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/piazzolla-italic-cyr.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Piazzolla"; font-style: italic; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/piazzolla-italic-lat.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+  @font-face { font-family: "Manrope"; font-style: normal; font-weight: 400 600; font-display: swap;
+    src: url(assets/fonts/manrope-cyr.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Manrope"; font-style: normal; font-weight: 400 600; font-display: swap;
+    src: url(assets/fonts/manrope-lat.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+
+  /* ---- тема: шесть цветов, два шрифта --------------------------------- */
+  .v-page {
+    --v-canvas: #101713; --v-surface: #18211c;
+    --v-ink: #efe9dc; --v-ink-soft: #adb3a6;
+    --v-accent: #d99a3e; --v-accent-ink: #171208;
+    --v-font-display: "Piazzolla", "Georgia", "Times New Roman", serif;
+    --v-font-text: "Manrope", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 5 6 8;
+    --v-radius: 10px;
+  }
+  .v-page .v-display { font-weight: 600; letter-spacing: -0.015em; }
+  .v-page .v-display--xl { line-height: .98; }
+  .v-page .v-display em { font-style: italic; font-weight: 500; color: var(--v-accent); }
+  .v-page .v-lede { font-weight: 500; }
+  .v-page [id] { scroll-margin-top: 5rem; }
+  /* текстовые ссылки как цели для пальца: не меньше 44 px по высоте */
+  .tap { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+  /* телефон: базовый текст 16 px, подписи 13 px, образцы 12 px */
+  @media (max-width: 760px) {
+    .v-page { --v-t-sm: 1rem; --v-t-xs: 0.8125rem; }
+  }
+
+  /* ---- шапка: прозрачная на первом экране, плотная после ---------------- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
+    padding: var(--v-3) var(--v-gutter); gap: var(--v-4);
+    background: linear-gradient(to bottom, rgb(16 23 19 / .88), rgb(16 23 19 / 0));
+    transition: background-color .24s var(--v-ease-out), box-shadow .24s var(--v-ease-out); }
+  .bar.is-scrolled { background: rgb(16 23 19); box-shadow: 0 1px 0 rgb(239 233 220 / .10), 0 8px 24px rgb(5 6 8 / .35); }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-base); letter-spacing: 0; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; min-height: 44px; }
+  .bar__mark i { width: .7em; height: .7em; border-radius: 2px; background: var(--v-accent); display: inline-block; transform: rotate(45deg); }
+  .bar__right { display: flex; align-items: center; gap: var(--v-5); }
+  .bar__tel { font-weight: 600; font-size: var(--v-t-sm); color: var(--v-ink); padding: 0 .25em; }
+  .bar__short { display: none; }
+  .bar__nav { display: flex; align-items: center; gap: var(--v-6); margin-left: auto; }
+  .bar__nav a { font-size: var(--v-t-sm); font-weight: 500; color: var(--v-ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; opacity: .88;
+    transition: opacity .18s var(--v-ease-out); }
+  @media (hover: hover) and (pointer: fine) { .bar__nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: .3em; } }
+  .bar__burger { display: none; width: 44px; height: 44px; border-radius: 50%; flex: none; place-content: center; gap: 5px; box-shadow: inset 0 0 0 1px var(--v-hair-strong); }
+  .bar__burger i { display: block; width: 18px; height: 2px; background: var(--v-ink); transition: transform .2s var(--v-ease-out), opacity .2s; }
+  .bar.is-open .bar__burger i:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .bar.is-open .bar__burger i:nth-child(2) { opacity: 0; }
+  .bar.is-open .bar__burger i:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  @media (max-width: 1240px) { .bar__tel { display: none; } }
+  @media (max-width: 1000px) {
+    .bar__burger { display: grid; }
+    .bar__nav { position: fixed; left: 0; right: 0; top: 0; padding: 4.75rem var(--v-gutter) var(--v-5); flex-direction: column; align-items: stretch; gap: 0; margin: 0;
+      background: rgb(16 23 19); box-shadow: 0 16px 32px rgb(5 6 8 / .5); z-index: -1; transform: translateY(-110%); visibility: hidden;
+      transition: transform .26s var(--v-ease-out), visibility 0s .26s; }
+    .bar.is-open .bar__nav { transform: none; visibility: visible; transition: transform .26s var(--v-ease-out); }
+    .bar__nav a { min-height: 52px; font-size: var(--v-t-base); border-top: 1px solid var(--v-hair); opacity: 1; }
+    .bar.is-open { background: rgb(16 23 19); }
+    .bar { gap: var(--v-3); }
+    .bar__right { margin-left: auto; gap: var(--v-3); }
+  }
+  /* затемнение под текстом слева, пока листается конфигуратор */
+  .conf__scrim { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: linear-gradient(to right, rgb(16 23 19 / .92) 0%, rgb(16 23 19 / .78) 38%, rgb(16 23 19 / .25) 66%, transparent 100%),
+                linear-gradient(to bottom, rgb(16 23 19 / .55) 0%, transparent 40%); }
+  .conf__top .v-display, .conf__rep h3 { text-shadow: 0 2px 18px rgb(5 6 8 / .7); }
+  .v-page .conf__rep p { color: var(--v-ink); opacity: 1; text-shadow: 0 1px 14px rgb(5 6 8 / .8); }
+  .v-page .conf__top .v-label { color: var(--v-ink); }
+  .v-page .sw__btn span { color: var(--v-ink); opacity: .8; }
+  .v-page .sw__btn.is-on span { opacity: 1; }
+  @media (max-width: 760px) {
+    .conf__scrim { background: linear-gradient(to bottom, rgb(16 23 19 / .9) 0%, rgb(16 23 19 / .82) 55%, rgb(16 23 19 / .35) 100%); }
+  }
+  @media (max-width: 760px) { .bar__full { display: none; } .bar__short { display: inline; } .bar__tel { display: none; } .bar .v-btn { padding: .75em 1.1em; font-size: .9375rem; } }
+
+  /* ---- hero: три плана, текст по центру сверху --------------------------- */
+  .hero__back img { width: 116%; height: 140%; left: -8%; top: -2%; object-fit: cover; object-position: 50% 50%; }
+  .hero__floor { position: absolute; inset: auto 0 0 0; height: 30%; z-index: 2; pointer-events: none;
+    background: linear-gradient(to top, var(--v-canvas) 0%, rgb(16 23 19 / .55) 50%, transparent 100%); }
+  .hero__veil { position: absolute; inset: 0 0 auto 0; height: 78%; z-index: 2; pointer-events: none;
+    background: radial-gradient(60% 55% at 50% 38%, rgb(16 23 19 / .82), rgb(16 23 19 / .55) 60%, transparent 100%),
+                linear-gradient(to bottom, rgb(16 23 19 / .7) 0%, rgb(16 23 19 / .45) 60%, transparent 100%); }
+  .hero__copy .v-display, .hero__copy .v-lede { text-shadow: 0 2px 22px rgb(5 6 8 / .75), 0 1px 3px rgb(5 6 8 / .6); }
+  .hero__copy .v-lede { opacity: 1; }
+  .hero__copy { position: absolute; z-index: 3; left: var(--v-gutter); right: var(--v-gutter); top: clamp(6rem, 15vh, 10rem);
+    text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .hero__copy .v-display { font-size: var(--v-t-3xl); max-width: 16ch; }
+  .hero__copy .v-display .v-k:nth-of-type(5) .v-ki { font-style: italic; font-weight: 500; color: var(--v-accent); }
+  .hero__rest { display: flex; flex-direction: column; align-items: inherit; }
+  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 44ch; color: var(--v-ink); opacity: .92; }
+  .hero__cta { margin-top: var(--v-6); }
+  .hero__note { position: absolute; z-index: 3; left: var(--v-gutter); right: var(--v-gutter); bottom: clamp(2rem, 6vh, 4rem);
+    display: flex; gap: var(--v-3) var(--v-8); flex-wrap: wrap; }
+  .hero__note > div { display: grid; gap: .15em; }
+  .hero__note .v-label { color: var(--v-ink-soft); }
+  .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); line-height: 1.1; }
+  .hero__note .v-nums b { color: var(--v-accent); font-weight: 500; }
+  @media (max-height: 820px) and (min-width: 761px) {
+    .hero__copy { top: 5.25rem; }
+    .hero__copy .v-display { font-size: var(--v-t-2xl); }
+  }
+  @media (max-width: 1000px) and (min-width: 761px) {
+    .hero__note { right: 36%; gap: var(--v-3) var(--v-6); }
+  }
+  @media (max-width: 760px) {
+    /* кухня видна: фронты и подсветка в нижней трети экрана, дверца стоит на столешнице */
+    .hero__back img { width: 180%; height: auto; left: -40%; top: auto; bottom: 5vh; object-fit: unset;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 42%); mask-image: linear-gradient(to bottom, transparent 0%, #000 42%); }
+    .hero__veil { display: none; }
+    .hero__floor { height: 16%; }
+    .hero__copy { top: 7.75rem; align-items: flex-start; text-align: left; }
+    .hero__copy .v-display { font-size: var(--v-t-2xl); }
+    .hero__copy .v-lede { max-width: 30ch; }
+    .hero__note { display: none; }
+  }
+
+  /* ---- фирменный ход: конфигуратор фасадов -------------------------------- */
+  .conf { position: absolute; inset: 0; }
+  .v-page .conf__img { position: absolute; inset: 0 -6% -16% -6%; width: 112%; max-width: none; height: 116%; object-fit: cover; object-position: 50% 50%; will-change: opacity; }
+  .v-page .conf__img + .conf__img { opacity: 0; }
+  .conf__top { position: absolute; z-index: 3; left: var(--v-gutter); right: var(--v-gutter); top: clamp(5.5rem, 13vh, 8rem); }
+  .conf__top > div:first-child, .conf__rep { max-width: 40rem; }
+  .conf__top .v-label { display: block; margin-bottom: var(--v-3); color: var(--v-accent); }
+  .conf__top .v-display { margin-bottom: var(--v-5); }
+  .conf__rep { position: relative; min-height: 9rem; }
+  .conf__rep > div { position: absolute; left: 0; top: 0; max-width: 34rem; }
+  .conf__rep h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-xl); line-height: 1.1; letter-spacing: -0.01em; margin-bottom: var(--v-2); }
+  .conf__rep p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 42ch; }
+  .conf__rep p b { color: var(--v-ink); font-weight: 500; }
+  .conf__rep .price { display: block; margin-top: var(--v-3); font-size: var(--v-t-sm); color: var(--v-ink); }
+  .conf__rep .price b { color: var(--v-accent); font-weight: 600; }
+  .sw { position: absolute; z-index: 3; right: 0; top: 0; display: grid; gap: var(--v-3); }
+  .sw__btn { display: flex; align-items: center; justify-content: flex-end; gap: var(--v-3); padding: 0; min-height: 44px; text-align: right; }
+  .sw__btn span { font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); transition: color .18s var(--v-ease-out), opacity .18s var(--v-ease-out); opacity: .6; }
+  .sw__btn i { width: 2.75rem; height: 2.75rem; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .18), 0 0 0 2px transparent, var(--v-e1);
+    transition: box-shadow .18s var(--v-ease-out), transform .18s var(--v-ease-out); }
+  .sw__btn.is-on span { color: var(--v-ink); opacity: 1; }
+  .sw__btn.is-on i { box-shadow: inset 0 0 0 1px rgb(255 255 255 / .18), 0 0 0 2px var(--v-accent), var(--v-e1); transform: scale(1.1); }
+  @media (hover: hover) and (pointer: fine) { .sw__btn:hover span { color: var(--v-ink); opacity: 1; } .sw__btn:hover i { transform: scale(1.06); } }
+  .sw__btn--graphite i { background: linear-gradient(135deg, #d5dbe3, #7c8794); }
+  .sw__btn--white i { background: linear-gradient(135deg, #43464a, #1c1f23); }
+  .sw__btn--oak i { background: linear-gradient(135deg, #e6e0d2, #b9b1a0); }
+  .sw__btn--green i { background: repeating-linear-gradient(0deg, #c5ced8 0 4px, #5d6772 4px 7px); }
+  .conf__cta { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(2.5rem, 8vh, 5rem); }
+  @media (max-width: 760px) {
+    .v-page .conf__img { inset: auto -42% 0 -42%; width: 184%; height: auto; object-fit: unset;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 34%); mask-image: linear-gradient(to bottom, transparent 0%, #000 34%); }
+    .conf__top { right: var(--v-gutter); max-width: none; top: clamp(4.5rem, 10vh, 6rem); }
+    .conf__top .v-display { margin-bottom: var(--v-4); }
+    .conf__rep { min-height: 11.5rem; }
+    .conf__rep h3 { font-size: var(--v-t-lg); }
+    /* образцы стоят сразу под текстом реплики, а не парят у кадра */
+    .sw { position: relative; top: auto; right: auto; margin-top: var(--v-3); grid-auto-flow: column; justify-content: start; gap: var(--v-3); }
+    .sw__btn { flex-direction: column; gap: var(--v-2); min-width: 48px; min-height: 48px; padding: 4px 6px; text-align: center; justify-content: flex-start; }
+    .sw__btn i { width: 2.75rem; height: 2.75rem; }
+    .sw__btn span { font-size: .75rem; letter-spacing: .04em; }
+    .conf__cta { display: none; }
+  }
+
+  /* ---- сколько стоит: три строки с ценой справа --------------------------- */
+  .price { display: grid; grid-template-columns: .8fr 1.4fr; gap: var(--v-9); align-items: start; }
+  .price__head .v-body { color: var(--v-ink-soft); margin-top: var(--v-4); }
+  .price__rows li { display: grid; grid-template-columns: 1fr auto; gap: var(--v-2) var(--v-6); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); align-items: start; }
+  .price__rows li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .price__rows h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; }
+  .price__rows p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 40ch; }
+  .price__rows .sum { grid-column: 2; grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); line-height: 1.1; color: var(--v-accent); text-align: right; white-space: nowrap; }
+  .price__rows .sum small { display: block; font-family: var(--v-font-text); font-weight: 500; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); margin-top: .35em; }
+  .price__note { margin-top: var(--v-5); color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 60ch; }
+  .price__note b { color: var(--v-ink); font-weight: 500; }
+  .price > * { min-width: 0; }
+  @media (max-width: 1000px) {
+    .price { grid-template-columns: 1fr; gap: var(--v-6); }
+    .price__rows li { grid-template-columns: 1fr; }
+    .price__rows .sum { grid-column: 1; grid-row: auto; text-align: left; white-space: normal; margin-top: var(--v-2); }
+  }
+
+  /* ---- наши работы: мозаика 4 колонки под фото клиента ------------------ */
+  .works__head { display: flex; flex-wrap: wrap; gap: var(--v-4) var(--v-8); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
+  .works__head .v-body { color: var(--v-ink-soft); max-width: 46ch; }
+  .works__grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(11rem, 17vw, 15rem); gap: var(--v-4); }
+  .work { position: relative; border-radius: var(--v-radius); overflow: hidden; background: var(--v-surface); box-shadow: var(--v-edge), var(--v-e1); }
+  .work--wide { grid-column: span 2; }
+  .v-page .work__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .v-page .work__img:not([src]) { display: none; }
+  .work__empty { position: absolute; inset: 0; display: grid; align-content: start; justify-items: center; gap: .3em; text-align: center; padding: 22% var(--v-4) var(--v-4);
+    background: radial-gradient(70% 60% at 50% 40%, rgb(217 154 62 / .10), transparent 70%); }
+  .work__empty .v-label { color: var(--v-ink-soft); }
+  .work__empty b { font-family: var(--v-font-display); font-weight: 500; font-style: italic; font-size: var(--v-t-lg); color: var(--v-ink); line-height: 1.1; }
+  .work.is-photo .work__empty { display: none; }
+  .work.is-photo::after { content: ""; position: absolute; inset: auto 0 0 0; height: 45%; background: linear-gradient(to top, rgb(16 23 19 / .8), transparent); }
+  .work figcaption { position: absolute; z-index: 2; left: var(--v-4); right: var(--v-4); bottom: var(--v-4); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); line-height: 1.4; }
+  .work figcaption b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 1000px) {
+    .works__grid { grid-auto-rows: clamp(12rem, 25vw, 14rem); }
+    .work__empty { padding-top: 12%; }
+    .work__empty b { font-size: var(--v-t-base); }
+  }
+  @media (max-width: 760px) {
+    .works__head { margin-bottom: var(--v-6); }
+    .works__grid { grid-template-columns: 1fr 1fr; grid-auto-rows: clamp(11rem, 52vw, 14rem); gap: var(--v-3); }
+    .work__empty { padding-top: 16%; }
+    .work__empty b { font-size: var(--v-t-base); }
+    .work figcaption { left: var(--v-3); right: var(--v-3); bottom: var(--v-3); }
+  }
+
+  /* ---- материалы: факты строками + три макро с шторками ---------------- */
+  .mat { display: grid; grid-template-columns: 1fr 1.05fr; gap: var(--v-9); align-items: start; }
+  .mat__facts li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-2); }
+  .mat__facts li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .mat__facts h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; }
+  .mat__facts p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 46ch; }
+  .mat__figs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-5); align-items: start; }
+  .mat__figs figure { position: relative; border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 3 / 4; box-shadow: var(--v-e2), var(--v-edge); }
+  .mat__figs figure img { width: 100%; height: 100%; object-fit: cover; }
+  .mat__figs figure:nth-child(2) { margin-top: var(--v-9); }
+  .mat__figs figure:nth-child(3) { margin-top: calc(-1 * var(--v-8)); }
+  .mat__figs figcaption { position: absolute; left: var(--v-4); right: var(--v-4); top: var(--v-4); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); }
+  @media (max-width: 760px) {
+    .mat { grid-template-columns: 1fr; gap: var(--v-7); }
+    .mat__figs { gap: var(--v-4); }
+    .mat__figs figure:nth-child(2) { margin-top: var(--v-7); }
+    .mat__figs figure:nth-child(3) { margin-top: calc(-1 * var(--v-6)); }
+  }
+
+  /* ---- опыт: что мы знаем после N кухонь, шесть промахов раскрывающимися строками */
+  .exp { display: grid; grid-template-columns: 1fr 1.3fr; gap: var(--v-7) var(--v-9); align-items: start; }
+  .exp__head .v-display { max-width: 14ch; }
+  .exp__sign { display: flex; align-items: center; gap: var(--v-4); margin-top: var(--v-5); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .exp__sign b { color: var(--v-ink); font-weight: 600; }
+  .exp__mark, .v-page .exp__face { width: 56px; height: 56px; border-radius: 50%; flex: none; }
+  .v-page .exp__face { object-fit: cover; }
+  .v-page .exp__face:not([src]) { display: none; }
+  .exp__mark { display: grid; place-items: center; box-shadow: inset 0 0 0 1px var(--v-hair-strong); background: var(--v-surface); }
+  .exp__mark i { width: 12px; height: 12px; border-radius: 2px; background: var(--v-accent); transform: rotate(45deg); }
+  .exp__sign.is-photo .exp__mark { display: none; }
+  .exp__list { grid-column: 1 / -1; }
+  .exp__row { border-top: 1px solid var(--v-hair); }
+  .exp__row:last-child { border-bottom: 1px solid var(--v-hair); }
+  .exp__row summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: var(--v-6); align-items: center; padding: var(--v-5) 0; min-height: 44px; }
+  .exp__row summary::-webkit-details-marker { display: none; }
+  .exp__row summary:focus-visible { outline-offset: -3px; }
+  .exp__q { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; max-width: 34ch; text-wrap: balance; }
+  .exp__plus { position: relative; width: 2.25rem; height: 2.25rem; border-radius: 50%; flex: none; box-shadow: inset 0 0 0 1px var(--v-hair-strong); transition: transform .24s var(--v-ease-out), box-shadow .18s var(--v-ease-out); }
+  .exp__plus::before, .exp__plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; background: var(--v-ink); transform: translate(-50%, -50%); }
+  .exp__plus::after { transform: translate(-50%, -50%) rotate(90deg); }
+  .exp__row[open] .exp__plus { transform: rotate(45deg); box-shadow: inset 0 0 0 1px var(--v-accent); }
+  .exp__row[open] .exp__plus::before, .exp__row[open] .exp__plus::after { background: var(--v-accent); }
+  @media (hover: hover) and (pointer: fine) { .exp__row summary:hover .exp__plus { transform: scale(1.06); } .exp__row[open] summary:hover .exp__plus { transform: rotate(45deg) scale(1.06); } }
+  .exp__a { display: grid; grid-template-columns: 11rem 1fr; gap: var(--v-4) var(--v-6); padding: 0 0 var(--v-6); max-width: 64rem; animation: exp-in .32s var(--v-ease-out) both; }
+  .exp__how { color: var(--v-accent); padding-top: .3em; }
+  .exp__a p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 58ch; text-wrap: pretty; }
+  @keyframes exp-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .exp__end { grid-column: 2; margin-top: var(--v-2); font-family: var(--v-font-display); font-weight: 500; font-style: italic; font-size: var(--v-t-xl); line-height: 1.25; letter-spacing: -0.01em; max-width: 26ch; text-wrap: pretty; }
+  .exp__end b { color: var(--v-accent); font-weight: 500; }
+  @media (max-width: 1000px) { .exp__a { grid-template-columns: 1fr; gap: var(--v-2); } .exp__how { padding-top: 0; } }
+  @media (max-width: 760px) {
+    .exp { grid-template-columns: 1fr; gap: var(--v-6); }
+    .exp__head .v-display { max-width: none; }
+    .exp__sign { margin-top: var(--v-4); }
+    .exp__row summary { gap: var(--v-4); padding: var(--v-4) 0; }
+    .exp__q { font-size: var(--v-t-base); }
+    .exp__a { padding-bottom: var(--v-5); }
+    .exp__end { grid-column: 1; font-size: var(--v-t-lg); }
+  }
+  @media (prefers-reduced-motion: reduce) { .exp__a { animation-duration: .01s; } .exp__plus { transition: none; } }
+
+  /* ---- отзывы с Яндекс.Карт: слоты под настоящие ------------------------- */
+  .reviews__head { display: flex; flex-wrap: wrap; gap: var(--v-6); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
+  .reviews__rating { display: flex; align-items: center; flex-wrap: wrap; gap: var(--v-2) var(--v-3); font-size: var(--v-t-sm); }
+  .reviews__num { font-family: var(--v-font-display); font-size: var(--v-t-2xl); line-height: 1; color: var(--v-accent); }
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__rating .tap { color: var(--v-ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--v-hair-strong); text-underline-offset: .2em; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); line-height: 1.3; letter-spacing: -0.01em; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 760px) { .reviews__list { grid-template-columns: 1fr; gap: var(--v-5); } .reviews__head { margin-bottom: var(--v-6); } }
+
+  /* ---- как заказать: пять шагов, настоящая последовательность ----------- */
+  .steps { display: grid; grid-template-columns: .9fr 1.3fr; gap: var(--v-9); align-items: start; }
+  .steps__head { position: sticky; top: clamp(5rem, 14vh, 8rem); }
+  .steps__head .v-body { color: var(--v-ink-soft); margin-top: var(--v-4); }
+  .steps__head .v-body b { color: var(--v-ink); font-weight: 500; }
+  .steps__list li { display: grid; grid-template-columns: 4.5rem 1fr; gap: var(--v-4); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); align-items: start; }
+  .steps__list li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .steps__list .num { font-family: var(--v-font-display); font-weight: 500; font-style: italic; font-size: var(--v-t-2xl); line-height: 1; color: var(--v-accent); }
+  .steps__list h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; margin-bottom: var(--v-2); }
+  .steps__list p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 48ch; }
+  .steps__list p b { color: var(--v-ink); font-weight: 500; }
+  @media (max-width: 760px) {
+    .steps { grid-template-columns: 1fr; gap: var(--v-7); }
+    .steps__head { position: static; }
+    .steps__list li { grid-template-columns: 3rem 1fr; }
+    .steps__list .num { font-size: var(--v-t-xl); }
+  }
+
+  /* ---- каталог тканей: карточки с фото и ценой за метр ------------------- */
+  .cat__head { display: flex; flex-wrap: wrap; gap: var(--v-4) var(--v-8); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
+  .cat__head .v-body { color: var(--v-ink-soft); max-width: 46ch; }
+  .cat__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: var(--v-5); }
+  .cat__card { display: grid; gap: var(--v-3); align-content: start; }
+  .cat__pic { position: relative; aspect-ratio: 3 / 4; border-radius: var(--v-radius); overflow: hidden; background: var(--v-surface); box-shadow: var(--v-e2), var(--v-edge); }
+  .cat__pic img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s var(--v-ease-out); }
+  @media (hover: hover) and (pointer: fine) { .cat__card:hover .cat__pic img { transform: scale(1.05); } }
+  .cat__tag { position: absolute; left: var(--v-3); top: var(--v-3); padding: .3em .7em; border-radius: 99px; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink); background: rgb(16 23 19 / .72); }
+  .cat__card h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; }
+  .cat__card p { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .cat__price { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); color: var(--v-accent); line-height: 1.1; }
+  .cat__price small { font-family: var(--v-font-text); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); margin-left: .4em; }
+  .cat__note { margin-top: var(--v-6); color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 60ch; }
+
+  /* ---- финал: по центру, свет за курсором --------------------------------- */
+  .close { height: 100%; display: grid; grid-template-rows: 1fr auto; padding: 0 var(--v-gutter);
+    background: radial-gradient(56rem 38rem at calc(var(--v-mx, .5) * 100%) calc(var(--v-my, .45) * 100%), rgb(217 154 62 / .16), transparent 62%); }
+  .close__inner { align-self: center; text-align: center; display: flex; flex-direction: column; align-items: center; padding-top: var(--v-9); }
+  .close__inner .v-display { max-width: 20ch; }
+  .close__inner .v-lede { margin: var(--v-5) auto 0; max-width: 40ch; color: var(--v-ink-soft); }
+  .close__cta { margin-top: var(--v-7); }
+  .close__hint { margin-top: var(--v-3); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 var(--v-7); margin-top: var(--v-6); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__meta a { color: var(--v-ink); font-weight: 600; }
+  .close__meta b { color: var(--v-ink); font-weight: 500; }
+  .who { display: flex; align-items: center; justify-content: center; gap: var(--v-4); margin-top: var(--v-6); color: var(--v-ink-soft); font-size: var(--v-t-sm); text-align: left; max-width: 44rem; }
+  .who__mark, .v-page .who__face { width: 56px; height: 56px; border-radius: 50%; flex: none; }
+  .v-page .who__face { object-fit: cover; }
+  .v-page .who__face:not([src]) { display: none; }
+  .who__mark { display: grid; place-items: center; box-shadow: inset 0 0 0 1px var(--v-hair-strong); background: var(--v-surface); }
+  .who__mark i { width: 12px; height: 12px; border-radius: 2px; background: var(--v-accent); transform: rotate(45deg); }
+  .who.is-photo .who__mark { display: none; }
+  .who b { color: var(--v-ink); font-weight: 600; }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-2) var(--v-4); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
+  @media (max-width: 760px) {
+    .close__inner { padding-top: var(--v-7); }
+    .close__inner .v-lede { max-width: 32ch; margin-top: var(--v-4); }
+    .close__cta { margin-top: var(--v-5); }
+    .close__hint { margin-top: var(--v-2); }
+    .close__meta { flex-direction: column; gap: 0; margin-top: var(--v-3); }
+    .who { margin-top: var(--v-4); }
+    .foot { padding: var(--v-4) 0; }
+  }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+  <div class="v-grain" aria-hidden="true"></div>
+
+  <header class="bar" id="bar">
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>Прокарниз</a>
+    <nav class="bar__nav" id="nav" aria-label="Разделы сайта">
+      <a href="#napravleniya">Направления</a>
+      <a href="#sryv">Для партнёров</a>
+      <a href="#usloviya">Условия</a>
+      <a href="#kak">Как начать</a>
+      <a href="#tkani">Ткани</a>
+      <a href="#usloviya-partnery">Контакты</a>
+    </nav>
+    <div class="bar__right">
+      <a class="bar__tel tap" href="tel:{{телефон}}">{{телефон}}</a>
+      <a class="v-btn" href="#usloviya-partnery"><span class="bar__full">Получить условия для партнёров</span><span class="bar__short">Получить условия</span></a>
+      <button class="bar__burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1 · УЗНАВАНИЕ: hero из трёх планов -->
+    <section data-v-act="pin" data-v-span="1.6" data-v-drift="#101713" aria-label="Карнизы и шторы для партнёров">
+      <div data-v-stage>
+        <div class="v-layer hero__back" data-v-parallax="-0.7">
+          <img src="assets/hero.webp" alt="" width="1920" height="1067">
+        </div>
+        <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__floor" aria-hidden="true"></div>
+
+        <div class="hero__copy">
+          <h1 class="v-display v-display--xl" data-v-cue="0 0.85 0" data-v-kinetic="lines" data-hero-cue>Карнизы и рулонные шторы для салонов и монтажников</h1>
+          <div class="hero__rest" data-v-cue="0 0.85 0" data-v-rise="0" data-hero-cue>
+            <p class="v-lede">Производитель без посредников: партнёрские условия, сроки изготовления в договоре и образцы, которые можно показать вашему клиенту.</p>
+            <div class="hero__cta"><a class="v-btn" href="#usloviya-partnery">Получить условия для партнёров</a></div>
+          </div>
+        </div>
+
+        <div class="hero__note" data-v-cue="0 0.7 0" data-v-rise="0" data-hero-cue>
+          <div><span class="v-label">Партнёрская цена</span><span class="v-nums">{{цена}}</span></div>
+          <div><span class="v-label">Срок изготовления</span><span class="v-nums">{{срок-изготовления}} дней</span></div>
+          <div><span class="v-label">Образцы для показа</span><span class="v-nums">{{образцы}}</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · ПОВОРОТ: четыре направления (фирменный ход) -->
+    <section data-v-act="pin" data-v-span="2.6" data-v-drift="#131c16" id="napravleniya" aria-label="Четыре направления">
+      <div data-v-stage>
+        <div class="conf" aria-hidden="true">
+          <img class="conf__img" src="assets/karniz-base.webp" alt="" width="1920" height="1067">
+          <img class="conf__img" src="assets/karniz-auto.webp" alt="" width="1920" height="1067" loading="lazy">
+          <img class="conf__img" src="assets/rulon.webp" alt="" width="1920" height="1067" loading="lazy">
+          <img class="conf__img" src="assets/zhalyuzi.webp" alt="" width="1920" height="1067" loading="lazy">
+        </div>
+        <div class="conf__scrim" aria-hidden="true"></div>
+
+        <div class="conf__top">
+          <div data-v-cue="0 1 0 0" data-v-rise="0">
+            <span class="v-label">Что можно заказать</span>
+            <h2 class="v-display v-display--md">Четыре направления. Один поставщик.</h2>
+          </div>
+          <div class="conf__rep">
+            <div data-v-cue="0 0.19 0 0.07">
+              <h3>Карнизы</h3>
+              <p>Потолочные и настенные, под ваш размер и цвет интерьера. <b>В заказе:</b> длина, цвет и крепёж по спецификации объекта.</p>
+              <span class="price v-nums">Партнёрская цена: <b>{{цена-карнизы}}</b></span>
+            </div>
+            <div data-v-cue="0.17 0.5 0.07 0.07">
+              <h3>Автоматические карнизы</h3>
+              <p>Шторы открываются с пульта или из приложения. <b>В заказе:</b> карниз с приводом и всё для подключения.</p>
+              <span class="price v-nums">Партнёрская цена: <b>{{цена-автоматические}}</b></span>
+            </div>
+            <div data-v-cue="0.48 0.83 0.07 0.07">
+              <h3>Рулонные шторы</h3>
+              <p>Ткань на валу, ширина и высота под конкретное окно. <b>В заказе:</b> каталог тканей и образцы для показа клиенту.</p>
+              <span class="price v-nums">Партнёрская цена: <b>{{цена-рулонные}}</b></span>
+            </div>
+            <div data-v-cue="0.81 2 0.07 0">
+              <h3>Жалюзи</h3>
+              <p>Горизонтальные и вертикальные, размер по окну. <b>В заказе:</b> цвет ламелей подтверждаем образцом до запуска.</p>
+              <span class="price v-nums">Партнёрская цена: <b>{{цена-жалюзи}}</b></span>
+            </div>
+          </div>
+
+          <div class="sw" role="group" aria-label="Выбор направления">
+            <button class="sw__btn sw__btn--graphite is-on" type="button" data-sw="0"><span>Карнизы</span><i aria-hidden="true"></i></button>
+            <button class="sw__btn sw__btn--white" type="button" data-sw="1"><span>Автомат</span><i aria-hidden="true"></i></button>
+            <button class="sw__btn sw__btn--oak" type="button" data-sw="2"><span>Рулонные</span><i aria-hidden="true"></i></button>
+            <button class="sw__btn sw__btn--green" type="button" data-sw="3"><span>Жалюзи</span><i aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="conf__cta">
+          <a class="v-btn" href="#usloviya-partnery" data-v-cue="0.6 0.99 0.06 0.03">Получить условия для партнёров</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · ЦЕНА БЕЗДЕЙСТВИЯ: что срывает проект партнёра -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#101713" id="sryv" aria-label="Что срывает проект">
+      <div class="v-wrap exp">
+        <div class="exp__head" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Почему у партнёров <em>срываются</em> проекты</h2>
+        </div>
+        <div class="exp__intro" data-v-in data-v-stagger="80">
+          <p class="v-body">Клиент уже заплатил вам, окно готово, а поставщик тянет срок или привёз не то. Расплачиваетесь вы, а не поставщик. Четыре причины, которые мы знаем, и что делаем, чтобы они вас не коснулись.</p>
+        </div>
+        <div class="exp__list" data-v-in data-v-stagger="70">
+          <details class="exp__row" open>
+            <summary><span class="exp__q">Поставщик тянет сроки</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Срок изготовления называем до заказа и записываем в договор. Если он сдвигается, вы узнаёте об этом сразу и успеваете предупредить клиента, а не выясняете в день монтажа.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Привезли не тот размер или цвет</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Перед запуском отправляем вам спецификацию: размеры, цвет, комплектация по каждому окну. Пока вы её не подтвердили, в производство заказ не уходит. Цвет подтверждаем по образцу, а не по картинке на экране.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Цена изменилась после заказа</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Цену по вашему заказу фиксируем в договоре. Вы считаете смету для своего клиента один раз и не пересчитываете её после нашего счёта.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Непонятно, кому звонить</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>За партнёром закреплён один человек: он принимает заявку, отвечает по срокам и разбирает вопросы. Не нужно искать, кто из отделов за что отвечает.</p></div>
+          </details>
+        </div>
+        <p class="exp__end" data-v-in data-v-in-self>Партнёру нужен поставщик, о котором <b>не приходится думать</b>, пока всё идёт по плану.</p>
+      </div>
+    </section>
+
+    <!-- 4 · ДОКАЗАТЕЛЬСТВО: что вы получаете -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#0f1512" id="poluchaete" aria-label="Что вы получаете">
+      <div class="v-wrap mat">
+        <div class="v-stack" data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--lg">Что вы получаете как партнёр</h2>
+          <p class="v-body v-soft">Три вещи, на которых держится работа с поставщиком: понятные условия, образцы в руках и срок на бумаге.</p>
+          <ul class="mat__facts">
+            <li><h3>Партнёрские условия, записанные заранее</h3><p>Партнёрская цена, минимальный заказ и порядок оплаты: {{условия-партнёров}}. Условия видны до первого заказа, а не обсуждаются после.</p></li>
+            <li><h3>Образцы для показа клиентам</h3><p>Образцы материалов и цветов, которые вы показываете на замере: {{образцы}}. Клиент выбирает вживую, а в производство уходит то, что он видел.</p></li>
+            <li><h3>Срок изготовления в договоре</h3><p>Срок для каждой группы изделий: {{срок-изготовления}} дней. Дата записана в договоре, и на неё можно опираться, назначая монтаж.</p></li>
+          </ul>
+        </div>
+        <div class="mat__figs">
+          <figure data-v-reveal="up" data-v-reveal-at="0.12 0.42">
+            <img src="assets/profil.webp" alt="Профиль карниза крупно" width="1200" height="1600" loading="lazy">
+            <figcaption>Карниз</figcaption>
+          </figure>
+          <figure data-v-reveal="left" data-v-reveal-at="0.2 0.5">
+            <img src="assets/tkan.webp" alt="Ткань рулонной шторы крупно" width="1200" height="1600" loading="lazy">
+            <figcaption>Ткань</figcaption>
+          </figure>
+          <figure data-v-reveal="up" data-v-reveal-at="0.3 0.6">
+            <img src="assets/mehanizm.webp" alt="Механизм рулонной шторы крупно" width="1200" height="1600" loading="lazy">
+            <figcaption>Механизм</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ВЫБОР: партнёрские условия, три строки -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#131c16" id="usloviya" aria-label="Условия для партнёров">
+      <div class="v-wrap price">
+        <div class="price__head" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Условия для партнёров</h2>
+          <p class="v-body">Конкретные цифры называем в ответ на заявку: они зависят от объёма и группы изделий. Ниже то, что вы узнаете сразу.</p>
+        </div>
+        <div data-v-in data-v-stagger="80">
+          <ul class="price__rows">
+            <li>
+              <h3>Партнёрская цена</h3>
+              <p>Отдельный прайс для салонов, монтажных компаний и дизайнеров. Цена по заказу фиксируется в договоре.</p>
+              <span class="sum v-nums">уточнить<small>по запросу</small></span>
+            </li>
+            <li>
+              <h3>Минимальный заказ</h3>
+              <p>Сколько нужно заказать, чтобы начать работать, и есть ли пробная партия для знакомства.</p>
+              <span class="sum v-nums">уточнить<small>по запросу</small></span>
+            </li>
+            <li>
+              <h3>Срок изготовления</h3>
+              <p>Дни до готовности заказа для каждой группы изделий. Записываем в договор.</p>
+              <span class="sum v-nums">уточнить<small>в договоре</small></span>
+            </li>
+          </ul>
+          <p class="price__note">Условия считаем <b>под ваш объём</b>: пришлите, что и в каком количестве берёте обычно, и мы ответим конкретным предложением.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · КАК СТАТЬ ПАРТНЁРОМ -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#0f1512" id="kak" aria-label="Как начать работать">
+      <div class="v-wrap steps">
+        <div class="steps__head" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Как начать работать</h2>
+          <p class="v-body">Пять шагов от заявки до первой отгрузки. <b>Условия</b> вы получаете до заказа, <b>образцы</b> смотрите вживую, <b>срок</b> фиксируем в договоре.</p>
+        </div>
+        <ol class="steps__list" data-v-in data-v-stagger="90">
+          <li><span class="num">1</span><div><h3>Заявка</h3><p>Пишете в мессенджер или звоните: кто вы (салон, монтаж, дизайнер) и что обычно заказываете.</p></div></li>
+          <li><span class="num">2</span><div><h3>Условия и прайс</h3><p>Присылаем <b>партнёрский прайс</b> и условия: минимальный заказ, оплата, сроки.</p></div></li>
+          <li><span class="num">3</span><div><h3>Образцы</h3><p>Передаём образцы, которые можно показывать клиентам. Цвета и материалы смотрите вживую.</p></div></li>
+          <li><span class="num">4</span><div><h3>Договор со сроком</h3><p>В договоре <b>цена и срок изготовления</b>. После подписания они не меняются.</p></div></li>
+          <li><span class="num">5</span><div><h3>Заказ и отгрузка</h3><p>Вы присылаете спецификацию, подтверждаете её, мы изготавливаем и отгружаем к дате из договора.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6а · КАТАЛОГ ТКАНЕЙ (пример, цены условные) -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#131c16" id="tkani" aria-label="Каталог тканей">
+      <div class="v-wrap">
+        <div class="cat__head" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Каталог тканей</h2>
+          <p class="v-body">Несколько тканей для примера. Образцы каждой можно потрогать и показать клиенту.</p>
+        </div>
+        <div class="cat__grid" data-v-in data-v-stagger="80">
+          <article class="cat__card">
+            <div class="cat__pic"><img src="assets/tkan.webp" alt="Плотная ткань серо-голубого цвета крупным планом" width="600" height="800" loading="lazy"><span class="cat__tag">Хит</span></div>
+            <h3>Лён «Север»</h3>
+            <p>Плотный натуральный лён, мягкие складки, цвет серо-голубой.</p>
+            <span class="cat__price">1 850 ₽<small>за метр</small></span>
+          </article>
+          <article class="cat__card">
+            <div class="cat__pic"><img src="assets/rulon.webp" alt="Ткань для рулонных штор" width="600" height="800" loading="lazy" style="object-position: 30% 50%"></div>
+            <h3>Рулонная «Дымка»</h3>
+            <p>Ровная ткань для рулонных штор, пропускает мягкий свет.</p>
+            <span class="cat__price">1 200 ₽<small>за метр</small></span>
+          </article>
+          <article class="cat__card">
+            <div class="cat__pic"><img src="assets/zhalyuzi.webp" alt="Светлые полосы жалюзи" width="600" height="800" loading="lazy"><span class="cat__tag">Новинка</span></div>
+            <h3>Жалюзи «Графит»</h3>
+            <p>Узкие ламели с матовым покрытием, не выгорают на солнце.</p>
+            <span class="cat__price">2 400 ₽<small>за метр</small></span>
+          </article>
+          <article class="cat__card">
+            <div class="cat__pic"><img src="assets/hero.webp" alt="Тяжёлые шторы в длинных складках у окна" width="600" height="800" loading="lazy" style="object-position: 12% 50%"></div>
+            <h3>Портьера «Вечер»</h3>
+            <p>Тяжёлая ткань, держит форму, хорошо закрывает от света.</p>
+            <span class="cat__price">2 950 ₽<small>за метр</small></span>
+          </article>
+        </div>
+        <p class="cat__note">Цены условные, для примера блока. Настоящие цены партнёрам присылаем вместе с прайсом.</p>
+      </div>
+    </section>
+
+    <!-- 7 · ДЕЙСТВИЕ -->
+    <section data-v-act="pin" data-v-span="1.4" data-v-drift="#131c16" id="usloviya-partnery" aria-label="Получить условия для партнёров">
+      <div data-v-stage>
+        <div class="close" data-v-spotlight>
+          <div class="close__inner">
+            <h2 class="v-display v-display--lg" data-v-cue="0 2 0 0" data-v-kinetic="lines">Напишите, что берёте обычно, и пришлём условия</h2>
+            <p class="v-lede" data-v-cue="0 2 0 0">Расскажите, кто вы: салон штор, монтажная компания или дизайнер. Ответим партнёрским прайсом и условиями работы.</p>
+            <div class="close__cta" data-v-cue="0 2 0 0" data-v-rise="0">
+              <a class="v-btn" href="{{ссылка-записи}}" data-v-magnet="0.22">Получить условия для партнёров</a>
+            </div>
+            <p class="close__hint" data-v-cue="0 2 0 0">Ответим в течение рабочего дня.</p>
+            <div class="close__meta" data-v-cue="0 2 0 0">
+              <a class="tap" href="tel:{{телефон}}">{{телефон}}</a>
+              <span class="tap">Производство: <b>&nbsp;{{адрес}}</b>, {{город}}</span>
+              <span class="tap">{{часы}}</span>
+            </div>
+          </div>
+          <footer class="foot">
+            <span>Прокарниз · {{город}} · {{реквизиты}}</span>
+            <span>Карнизы, автоматические карнизы, рулонные шторы и жалюзи для партнёров</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  (function () {
+    // На телефоне текст hero не гаснет до конца сцены: реплики «встречают» и держатся.
+    if (window.matchMedia('(max-width: 760px)').matches) {
+      document.querySelectorAll('[data-hero-cue]').forEach(function (el) { el.setAttribute('data-v-cue', '0 1 0 0'); });
+    }
+  })();
+
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Шапка: плотный фон, как только уехал первый экран.
+  (function () {
+    var bar = document.getElementById('bar'), on = null;
+    function check() { var s = window.scrollY > 80; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', check, { passive: true }); check();
+    // Меню на узких экранах: бургер открывает список разделов, ссылка или Esc закрывают.
+    var burger = bar.querySelector('.bar__burger');
+    function setOpen(o) { bar.classList.toggle('is-open', o); burger.setAttribute('aria-expanded', o); }
+    burger.addEventListener('click', function () { setOpen(!bar.classList.contains('is-open')); });
+    bar.querySelectorAll('.bar__nav a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  })();
+
+  // Фирменный ход: четыре направления. Четыре кадра лежат друг на друге,
+  // прозрачность трёх верхних ведётся от --v-p акта: плато на каждом, кроссфейд между ними.
+  (function () {
+    var act = document.getElementById('napravleniya');
+    var imgs = act.querySelectorAll('.conf__img');
+    var sws = act.querySelectorAll('.sw__btn');
+    var live = false, lastF = -1, lastN = -1;
+    var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function ss(t) { t = t < 0 ? 0 : t > 1 ? 1 : t; return t * t * (3 - 2 * t); }
+    function paint(f) {
+      for (var i = 1; i < imgs.length; i++) { var o = f - (i - 1); imgs[i].style.opacity = (o < 0 ? 0 : o > 1 ? 1 : o).toFixed(3); }
+      var n = Math.round(f);
+      if (n !== lastN) { lastN = n; sws.forEach(function (s, i) { s.classList.toggle('is-on', i === n); s.setAttribute('aria-pressed', i === n); }); }
+    }
+    function tick() {
+      var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+      var x = p * 3, k = Math.min(Math.floor(x), 2), f = k + ss((x - k - 0.35) / 0.3);
+      if (f !== lastF) { lastF = f; paint(f); }
+      if (live) requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
+    tick();
+    // Клик по образцу: прокрутка к тому месту акта, где это направление стоит на плато.
+    var stops = [0.04, 0.333, 0.667, 0.96];
+    sws.forEach(function (s, i) {
+      s.addEventListener('click', function () {
+        var top = act.getBoundingClientRect().top + window.scrollY;
+        var y = top + (act.offsetHeight - window.innerHeight) * stops[i];
+        window.scrollTo({ top: y, behavior: RM ? 'instant' : 'smooth' });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

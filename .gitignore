@@ -1,0 +1,8 @@
+# Рабочие материалы - не публикуем
+shtory-demo/lab/
+shtory-demo/raw/
+shtory-demo/brief.md
+shtory-demo/images.json
+shtory-v2-demo/
+.env
+*.log
